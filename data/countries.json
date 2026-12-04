@@ -1,0 +1,12 @@
+{
+ "updated": "2026-11-28",
+ "year": 2024,
+ "status": "prototype",
+ "sources": [],
+ "fields": {
+  "gdp": "명목 GDP, 조 달러",
+  "growth": "실질 GDP 성장률, %",
+  "pop": "인구, 백만 명"
+ },
+ "countries": []
+}
